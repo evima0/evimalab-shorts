@@ -52,8 +52,12 @@ A のまわりに β ずつ回した V_n は、すき間なく扇の形に並び
 上の形をそのまま n + 1 枚ずつ並べると、縁と辺を共有するのは外の 2 枚だけになります。
 しかし、内側のピースのとがった先が、点 A と点 D の 2 か所で、縁に 1 点だけ届いてしまいます。
 
-そこで、Mann（2002 年）の「出っぱりと受けを付ける」考え方を借りて、次の 3 つの変形をしました。
-具体的な形と寸法は、この動画のために決めたものです。
+この問題は Mann（2002 年）が解決しています。フォーダーベルク・タイルに小さな出っぱりと受けを付けると、
+2 枚でほかのタイルを（1 点も外に触れさせずに）完全に囲めます。
+Adams ら（2020 年）も、Mann の変形で 2 枚が複数枚を完全に囲めることに触れています。
+
+ここでは、その考え方を V_7 に当てはめて、次の 3 つの変形をしました。
+下に書いた具体的な形と寸法は、Mann の論文のものではなく、この動画のために決めたものです。
 
 1. **出っぱり**: ピースの端の辺（E と ρ(E) を結ぶ辺）の E 側に、小さな三角形の出っぱりを付ける。
    D 側の扇のいちばん外の 1 枚の出っぱりが、ちょうど点 A を覆う位置と大きさにする（A 側と D 側は点対称なので、点 D も同時に覆われる）
@@ -94,4 +98,4 @@ A のまわりに β ずつ回した V_n は、すき間なく扇の形に並び
 - Winkler, P. *Mathematical Puzzles* (Revised Edition). A K Peters/CRC Press.（Not Burning Brownies。Michael Littman と David McAllester の考案）
   <https://math.dartmouth.edu/news-resources/electronic/puzzlebook/book/book.pdf>
 - Adams, J., Lopez, G., Mann, C., & Tran, N. (2020). Your Friendly Neighborhood Voderberg Tile. *Mathematics Magazine*, 93(2), 83–90. <https://doi.org/10.1080/0025570X.2020.1708685>
-- Mann, C. (2002). A Tile with Surround Number 2. *The American Mathematical Monthly*, 109.
+- Mann, C. (2002). A Tile with Surround Number 2. *The American Mathematical Monthly*, 109(4), 383–388.
