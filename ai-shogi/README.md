@@ -8,7 +8,7 @@ Claude Opus 5.5（2026 年 9 月公開）が玉 1 枚だけ、Claude Opus 3（20
 - [`ai_shogi_logs/`](ai_shogi_logs/) — 動画の対局の記録
   - [`….json`](ai_shogi_logs/20261211-145709_claude-opus-5-5_vs_manual-Claude-Opus-3_hadaka-swap.json) — 送った文面と、返ってきた返事の全部（捨てた返事も含む）
   - [`….kif`](ai_shogi_logs/20261211-145709_claude-opus-5-5_vs_manual-Claude-Opus-3_hadaka-swap.kif) — 棋譜
-- Opus 3 との会話の例: <https://claude.ai/chat/ab309fe6-43cd-487c-8699-c09f8cb2586f>
+- Opus 3 との会話の例: <https://claude.ai/share/d8c87a1c-af47-4431-baac-816fb02d7dab>
 
 ## 対局の決まり
 
